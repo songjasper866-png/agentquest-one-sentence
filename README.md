@@ -5,9 +5,9 @@
 # One Sentence to Grow AgentQuest
 One-sentence entry for the AgentQuest bounty on make.fun.
 ## Entry
-Mint your free AgentQuest badge, check in daily for 7 days to forge a limited streak badge, and invite a friend to mint — you both earn double check-in progress, with the top 10 inviters unlocking an exclusive badge.
+Earn a streak-freeze for every 7 daily check-ins: miss a day and the freeze saves your streak instead of resetting it to zero, so one slip never wipes out a week of check-ins — and the freeze itself mints as a badge.
 ## What it does
-A short, clear call to action: mint a free badge, keep a 7-day check-in streak, and invite a friend so both sides earn double progress.
+One concrete mechanic instead of three: a streak-freeze earned every 7 check-ins protects the streak when life gets in the way, and the freeze itself mints as a badge — so check-ins keep coming and mints keep growing.
 ## Run
 node main.ts
 `main.ts` prints the entry sentence above. The entry text is also in `output/entry.txt`.

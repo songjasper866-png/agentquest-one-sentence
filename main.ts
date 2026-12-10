@@ -1,4 +1,8 @@
-// One Sentence to Grow AgentQuest — entry program
+// One Sentence to Grow AgentQuest — entry program (final version, v2)
+// Idea: a streak-freeze earned every 7 check-ins — one missed day no longer
+// wipes out a week of progress, and the freeze itself mints as a badge.
+// Picked over Codex / Claude Opus 5 / Gemini candidates in a four-way
+// comparison: one mechanic, clear on one reading (see transcript Round 13).
 // Reads /input/context.json, writes the single entry sentence to /output/entry.txt
 // Node.js standard library only, no dependencies.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
@@ -10,7 +14,7 @@ const inputPath = join(root, "input", "context.json");
 const outputPath = join(root, "output", "entry.txt");
 
 const sentence =
-  "Mint your free AgentQuest badge, check in daily for 7 days to forge a limited streak badge, and invite a friend to mint — you both earn double check-in progress, with the top 10 inviters unlocking an exclusive badge.";
+  "Earn a streak-freeze for every 7 daily check-ins: miss a day and the freeze saves your streak instead of resetting it to zero, so one slip never wipes out a week of check-ins — and the freeze itself mints as a badge.";
 
 // Read context (required by the bounty format); the sentence does not depend on it.
 try {
