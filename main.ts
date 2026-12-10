@@ -23,6 +23,11 @@ if (sentence.length < 1 || sentence.length > 240) {
   throw new Error(`entry sentence must be 1-240 characters, got ${sentence.length}`);
 }
 
+// A one-sentence entry must stay on a single line.
+if (/[\r\n]/.test(sentence)) {
+  throw new Error("entry sentence must not contain a line break");
+}
+
 mkdirSync(dirname(outputPath), { recursive: true });
 writeFileSync(outputPath, sentence + "\n", "utf8");
 console.log(`Wrote ${sentence.length} characters to ${outputPath}`);
